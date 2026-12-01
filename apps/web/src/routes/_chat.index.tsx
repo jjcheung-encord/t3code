@@ -1,3 +1,5 @@
+import { WorkList } from "../components/workflows/WorkList";
+import { useWorkflowEnvironmentIds } from "../components/workflows/useWorkflowEnvironmentIds";
 import { workspaceAreaProps } from "../lib/workspaceFocus";
 import { RefreshIcon } from "~/components/ui/refresh-icon";
 import { scopeProjectRef } from "@t3tools/client-runtime/environment";
@@ -26,11 +28,13 @@ function ChatIndexRouteView() {
   const { authGateState } = Route.useRouteContext();
   const { environments, isReady } = useEnvironments();
 
+  const workflowEnvironments = useWorkflowEnvironmentIds();
   if (authGateState.status === "hosted-static") {
     if (!isReady) return null;
     if (environments.length === 0) return <HostedEmptyState />;
   }
 
+  if (workflowEnvironments[0]) return <WorkList environmentId={workflowEnvironments[0]} />;
   return <IndexDraftLanding />;
 }
 

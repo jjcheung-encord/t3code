@@ -13301,5 +13301,22 @@
   "5fa1bf9356566f49": "Öppna chatten som den här skärmbilden eller inspelningen kommer från och försök igen.",
   "fe58cbefbe807434": "Försök igen eller ta bort misslyckade filuppladdningar innan du sparar denna prompt",
   "987dc6b9898eff50": "Arbetsflödeskörning",
-  "cc33fdbe7deb587e": "Välj en körning först"
+  "cc33fdbe7deb587e": "Välj en körning först",
+  "d25661576338fcf0": "Needs you",
+  "5d60720a14065930": "Nothing needs your input.",
+  "a7ddca9090b5aa95": "No work in progress.",
+  "5adae89038e49ed1": "No published changes yet.",
+  "9558c020da93a2a7": "Closed locally",
+  "80191d920e503bc9": "Describe the PR feedback to address…",
+  "b100b89a71249253": "Start work",
+  "d9854f1eff978878": "Inspect blocker",
+  "aa0e3c8bc9039934": "View run",
+  "8c3584c9e616cb0f": "Hide decision",
+  "5a3a124ee14e9dfe": "Respond",
+  "a8b9fcfc073d91b7": "Work list",
+  "72944dbdff079f0c": "What needs doing?",
+  "cbf75aed06238d4a": "Add a project first",
+  "7a5a91b61695f913": "Install the PR feedback workflow in this environment to start work.",
+  "9017068bbc03ce57": "Terminal access is required to start work.",
+  "8585adafb4207f28": "Starting PR feedback…"
 }

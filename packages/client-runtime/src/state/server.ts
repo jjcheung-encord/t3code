@@ -2071,6 +2071,10 @@ export function createServerEnvironmentAtoms<R, E>(
         key: ({ environmentId, input }) => JSON.stringify([environmentId, input.runId, input.name]),
       },
     }),
+    startWorkItem: createEnvironmentRpcCommand(runtime, {
+      label: "environment-data:server:work-list:start",
+      tag: WS_METHODS.workListStart,
+    }),
     resumeWorkflowRun: createEnvironmentRpcCommand(runtime, {
       label: "environment-data:server:workflows:resume",
       tag: WS_METHODS.workflowsResume,
